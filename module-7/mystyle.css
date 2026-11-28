@@ -1,0 +1,32 @@
+
+/*
+ * Student: Peter Ddamulira
+ * Course: CSD420 - Advanced Java Programming
+ * Assignment: Module 7.2
+ * Date: November 28, 2026
+ *
+ * Purpose: Define external CSS styles for JavaFX shapes.
+ */
+
+/* White circle with a black stroke */
+.plaincircle {
+    -fx-fill: white;
+    -fx-stroke: black;
+    -fx-stroke-width: 1;
+}
+
+/* Rectangle border around the first circle */
+.circleborder {
+    -fx-border-color: black;
+    -fx-border-width: 4;
+}
+
+/* Red circle */
+#redcircle {
+    -fx-fill: red;
+}
+
+/* Green circle */
+#greencircle {
+    -fx-fill: green;
+}
